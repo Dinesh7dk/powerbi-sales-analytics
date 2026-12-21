@@ -38,7 +38,7 @@ The source workbook contains a detailed sales table with **9,994 records** and t
 
 ## Repository Contents
 
-The workbook used for this analysis includes the source sales table and supporting summary sheets. A CSV export of the detailed `salesdata` sheet is available separately as `retail_sales_data.csv`.
+The source workbook includes the detailed sales table and supporting summary sheets. A CSV export of the detailed `salesdata` sheet has been prepared locally as `retail_sales_data.csv`; it still needs to be added to the repository.
 
 ## Purpose
 
